@@ -1,0 +1,14 @@
+[
+    {
+        "device_id": "device123",
+        "key": "key12345",
+        "expirydate": "31-12-2025",
+        "Allowoffline": true
+    },
+    {
+        "device_id": "639978c6e8280403",
+        "key": "Aa123123@",
+        "expirydate": "15-12-2027",
+        "Allowoffline": false
+    }
+]
