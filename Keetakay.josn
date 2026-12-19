@@ -11,11 +11,4 @@
         "expirydate": "15-12-2027",
         "Allowoffline": false
     },
-    
-    {
-        "device_id": "5c8089cc5c93c132",
-        "key": "Aa123123@#",
-        "expirydate": "15-12-2027",
-        "Allowoffline": false
-    },
 ]
